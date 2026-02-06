@@ -13,7 +13,7 @@ def extract_abc_parquet(parquet_file, output_dir, limit=5, list_only=False):
 
     print(f"Loading parquet file: {parquet_file}...")
     try:
-        df = pd.read_parquet(parquet_file)
+        df = pd.read_parquet(parquet_file, engine='fastparquet')
     except Exception as e:
         print(f"Error reading parquet file: {e}")
         print("Make sure you have pyarrow or fastparquet installed.")
