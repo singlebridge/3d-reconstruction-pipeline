@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 3D Point Cloud Reconstruction Pipeline
 
 This project implements a modular 3D reconstruction pipeline suitable for handling point cloud data (ShapeNet, KITTI, custom scans). It combines classic geometric processing (Open3D) with interfaces for state-of-the-art Deep Learning models (PMP-Net++, PU-GCN).
@@ -44,3 +45,6 @@ This pipeline includes placeholders for Deep Learning models. To enable them:
 2. **Upsampling**: Clone [PU-GCN](https://github.com/guochengqian/PU-GCN) and adapt `pipeline/upsampling.py`.
 
 Update the `__init__` methods in the respective wrapper classes to load the weights.
+=======
+# 3d-reconstruction-pipeline
+>>>>>>> 3ff7ce48d4d31329063b05917aedce86e342984c

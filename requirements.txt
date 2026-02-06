@@ -3,3 +3,6 @@ numpy
 torch
 argparse
 matplotlib
+pandas
+pyarrow
+fastparquet
